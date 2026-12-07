@@ -4,6 +4,14 @@
 [![Dart CLI](https://img.shields.io/badge/Dart-CLI-0175C2.svg)](https://dart.dev)
 [![Flutter](https://img.shields.io/badge/Flutter-All-02569B.svg)](https://flutter.dev)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Maintenance](https://img.shields.io/badge/Maintenance-Discontinued-red.svg)](#)
+
+> [!WARNING]
+> **Project Maintenance Discontinued**
+>
+> This project is no longer actively maintained. No new features, bug fixes, or updates are planned, and issues/pull requests are no longer actively monitored.
+>
+> The existing releases remain available as-is under the MIT License. If you would like to continue development or customize it for your needs, you are welcome to fork this repository. Thank you to everyone who used and supported FVB!
 
 **Flutter Version Bumper (FVB)** is a professional-grade command-line tool designed to automate the process of version management in Flutter and Dart projects. It eliminates the manual burden of editing `pubspec.yaml`, ensuring that your versioning follows **Semantic Versioning (SemVer)** principles while keeping build numbers consistent across every release.
 
@@ -294,15 +302,13 @@ lib/
 
 ## 🗺️ Roadmap
 
-Curious about what's coming next? Check out our [ROADMAP.md](ROADMAP.md) for planned features, upcoming milestones (Rollback Engine, Conventional Changelogs, CI/CD audits), and estimated release versions.
+> **Note:** Maintenance of this project has been discontinued. The historical roadmap in [ROADMAP.md](ROADMAP.md) is kept for reference only, and no further milestones are planned.
 
 ---
 
 ## 🤝 Contributing
 
-Contributions are welcome! If you want to contribute, please check out our [Contributing Guidelines](CONTRIBUTING.md) for development setup, code standards, and PR workflows.
-
-Feel free to open an issue or submit a Pull Request!
+This project is no longer actively maintained, so issues and pull requests are not being actively reviewed. However, the codebase is licensed under the MIT License — feel free to fork the repository and continue development independently. See [CONTRIBUTING.md](CONTRIBUTING.md) if you'd like reference notes on the project setup.
 
 ---
 

@@ -1,5 +1,8 @@
 # 🗺️ Flutter Version Bumper (FVB) Roadmap
 
+> [!WARNING]
+> **Maintenance Discontinued:** This project is no longer actively maintained. The milestones listed below are kept for historical reference only and will not be implemented.
+
 Welcome to the **Flutter Version Bumper (FVB)** project roadmap! This document outlines our vision, upcoming milestones, planned features, and estimated target releases.
 
 FVB follows [Semantic Versioning (SemVer)](https://semver.org/) and modern Dart standards to deliver a developer-first release automation tool for Flutter and Dart applications.
